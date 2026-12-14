@@ -1,12 +1,13 @@
-// A working best-game-01 entry (Node 22, standard library only): the game is this directory's
-// game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
-// modules, no library and no network request), and the program hands it in. It copies game/ and
-// screenshots/ from beside this file to /output and writes /output/dossier.json, the summary the
-// judge reads, with the vendored make.fun library. A starting point, not a winner: Block Dodger, a
-// plain 2D canvas game where a paddle dodges falling blocks and catches coins, with a title screen,
-// score, lives and levels, game over and restart, flat colours and no sound. Build your own game
-// (any genre, any library you vendor under game/, or none), put your 3 or 4 PNG or JPEG screenshots
-// in screenshots/ (the first by name is the cover) and run it.
+// Emberfall Tactics entry program (Node 22, standard library only).
+// The game itself lives in game/ beside this file: a turn-based tactics
+// battle game (four heroes, terrain, enemy AI, three battles) written in
+// vanilla JS on a canvas, with no library and no network request. This
+// program hands the entry in: it copies game/ and screenshots/ to /output
+// and writes /output/dossier.json with the vendored make.fun library, so
+// the judge reads the same summary a local run produces. The screenshots
+// are real renders of the game (selection with movement and attack
+// ranges, a fireball combat moment, the enemy turn, and victory), the
+// first by name serving as the cover.
 //
 // Serve it locally with `node serve.ts`, then open http://localhost:8080.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
